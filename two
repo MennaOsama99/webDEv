@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>  
+        <title> My page title</title>
+    </head>
+    <body>
+      
+<a href="https://www.google.com">This is my website</a>  
+      <hr>
+      
+      <img src="image path" alt="text displayed" width="300px">     
+   
+    <ol type="A">
+      <li> My favourite movies/li>
+ 
+      <li>movie 1</li>
+      <li>movie 2</li>
+
+    </ol>
+
+    <ul>
+	<li>first item</li>
+	<li>second item</li>
+
+     </ul>
+
+
+    <table>
+        <tr><th>table header</th></tr>
+        <tr><td>table data in row 1</td>
+        <tr><td>table data in row 2</td>
+
+     </table>    
+   
+   
+    
+    </body>
+</html>
