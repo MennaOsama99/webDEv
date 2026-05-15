@@ -1,0 +1,63 @@
+/* Header styling for layout and fixed positioning [1] */
+header {
+    background-color: #f0f0f0;
+    width: 100%;
+    position: fixed;
+    display: flex; /* Aligns items horizontally [1] */
+    justify-content: space-between; /* Pushes logo and nav apart [1] */
+    align-items: center;
+    padding: 10px 200px;
+    z-index: 999; /* Keeps header visible on top of all page elements [1] */
+}
+
+/* Logo specific styling [1] */
+.logo {
+    text-decoration: none; /* Removes underline [1] */
+    color: #3a6cf4;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.8em;
+}
+
+/* Navigation link styling [1] */
+.navigation a {
+    color: #3a6cf4;
+    text-decoration: none; /* Removes underline [1] */
+    font-size: 1.1em;
+    font-weight: 500;
+    padding-left: 30px; /* Increases clickable area [1] */
+}
+
+/* Hover effect for navigation links [1] */
+.navigation a:hover {
+    color: blue; /* Changes color to blue on hover [1] */
+}
+
+/* Layout for the main developer section [1] */
+.main {
+    padding: 100px 200px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.main h2 {
+    font-size: 3em;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #3a6cf4;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    font-size: 2em;
+    padding-right: 15px;
+    color: #3a6cf4;
+}
